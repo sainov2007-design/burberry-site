@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Burberry | Официальный бренд</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Georgia', serif;
+      color: #222;
+      background: #f8f6f3;
+      line-height: 1.6;
+    }
+
+    header {
+      background: url("https://images.unsplash.com/photo-1617059063189-9f9cce40990c?auto=format&fit=crop&w=1920&q=80") center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 160px 20px;
+    }
+    header h1 {
+      font-size: 60px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+    header p {
+      font-size: 22px;
+      margin: 20px 0 40px;
+    }
+    header button {
+      background: #000;
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    header button:hover {
+      background: #b18c5d;
+      color: #fff;
+    }
+
+    nav {
+      background: #000;
+      padding: 15px 0;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav a:hover {
+      color: #b18c5d;
+    }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      font-size: 18px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 42px; }
+      header p { font-size: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">О бренде</a>
+    <a href="#collections">Коллекции</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <header>
+    <h1>Burberry</h1>
+    <p>Британская элегантность с 1856 года</p>
+    <button>Перейти в каталог</button>
+  </header>
+
+  <section id="about">
+    <h2>О бренде</h2>
+    <p>
+      Burberry — легендарный британский бренд, сочетающий классику, утончённость и инновации. 
+      Основан в 1856 году Томасом Бёрберри, компания стала символом высокого стиля и качества. 
+      Тренч, клетка Burberry и минимализм — визитная карточка бренда, известная во всём мире.
+    </p>
+  </section>
+
+  <section id="collections">
+    <h2>Актуальные коллекции</h2>
+    <div class="features">
+      <div class="card">👔 Мужская коллекция — традиции и современность.</div>
+      <div class="card">👗 Женская коллекция — элегантность и уверенность.</div>
+      <div class="card">👜 Аксессуары — шарфы, сумки и обувь премиум-класса.</div>
+    </div>
+
+    <div class="gallery" style="margin-top:60px;">
+      <img src="https://images.unsplash.com/photo-1604328702641-31a7c91d4c92?auto=format&fit=crop&w=1000&q=80" alt="Коллекция Burberry">
+      <br><br>
+      <img src="https://images.unsplash.com/photo-1618354691373-8b7e64d3f87f?auto=format&fit=crop&w=1000&q=80" alt="Burberry Lookbook">
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Свяжитесь с нами</h2>
+    <p>Официальный сайт: <a href="https://www.burberry.com/" target="_blank">www.burberry.com</a></p>
+    <p>Email: info@burberry.com</p>
+    <p>Следите за нами в соцсетях: @Burberry</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Burberry Limited. Все права защищены.</p>
+  </footer>
+</body>
+</html>
